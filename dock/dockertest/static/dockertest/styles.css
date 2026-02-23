@@ -1,0 +1,36 @@
+.app-bg {
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 10% 10%, rgba(99, 102, 241, 0.25), rgba(99, 102, 241, 0) 55%),
+    radial-gradient(900px 500px at 90% 20%, rgba(20, 184, 166, 0.22), rgba(20, 184, 166, 0) 60%),
+    linear-gradient(180deg, #0b1220 0%, #0a1020 40%, #070b14 100%);
+}
+
+.hero-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 1.25rem;
+  padding: 2.25rem;
+  backdrop-filter: blur(10px);
+}
+
+.feature {
+  background: rgba(15, 23, 42, 0.03);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 0.9rem;
+  padding: 1rem 1.1rem;
+  height: 100%;
+}
+
+.feature-title {
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  letter-spacing: -0.01em;
+}
+
+code {
+  background: rgba(2, 6, 23, 0.06);
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.35rem;
+}
+
